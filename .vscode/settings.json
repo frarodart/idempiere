@@ -1,0 +1,8 @@
+{
+    "github.copilot.chat.localIndex.enabled": true,
+    "antigravity.autoOpenFiles": true,
+    "github.copilot.chat.githubMcpServer.enabled": true,
+    "github.copilot.chat.githubMcpServer.lockdown": true,
+    "github.copilot.chat.githubMcpServer.readonly": true,
+    "github.copilot.chat.languageContext.typescript.includeDocumentation": true
+}
